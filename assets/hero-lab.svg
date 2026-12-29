@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 640" role="img" aria-labelledby="title desc">
+  <title id="title">校園減碳實驗室插圖</title>
+  <desc id="desc">綠色校園、地球、樹木、風車與低碳出行路線組成的地圖。</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe9aa"/>
+      <stop offset="1" stop-color="#f7c97e"/>
+    </linearGradient>
+    <linearGradient id="earth" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#66b8a1"/>
+      <stop offset="1" stop-color="#176b5d"/>
+    </linearGradient>
+    <linearGradient id="land" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c9ee83"/>
+      <stop offset="1" stop-color="#7fca69"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#153f35" flood-opacity=".18"/>
+    </filter>
+    <style>
+      .float-a { animation: floatA 5s ease-in-out infinite; transform-origin: center; }
+      .float-b { animation: floatB 6.2s ease-in-out infinite; transform-origin: center; }
+      .spin { animation: spin 12s linear infinite; transform-origin: 632px 188px; }
+      .dash { stroke-dasharray: 10 15; animation: dash 16s linear infinite; }
+      @keyframes floatA { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-10px) rotate(2deg); } }
+      @keyframes floatB { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(8px) rotate(-2deg); } }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      @keyframes dash { to { stroke-dashoffset: -150; } }
+      @media (prefers-reduced-motion: reduce) { .float-a,.float-b,.spin,.dash { animation: none; } }
+    </style>
+  </defs>
+
+  <path d="M78 170c25-79 112-119 192-95 56 16 81 75 145 65 69-11 108-61 183-34 60 21 93 81 74 145-19 65-85 87-101 153-15 63-58 117-135 122-79 5-124-52-197-63-82-13-159 8-202-49-42-55 8-104 11-161 2-32 12-54 30-83Z" fill="#fff7de"/>
+  <circle cx="608" cy="118" r="48" fill="#f8a95d"/>
+  <circle cx="608" cy="118" r="67" fill="none" stroke="#f8a95d" stroke-opacity=".24" stroke-width="3" stroke-dasharray="5 10"/>
+
+  <g class="float-a">
+    <path d="M113 123c25-22 52-24 81-8-2 34-21 52-58 53-4-19-12-33-23-45Z" fill="#9bd86d"/>
+    <path d="M113 123c24 10 41 23 55 41" fill="none" stroke="#4c9e62" stroke-width="5" stroke-linecap="round"/>
+  </g>
+
+  <g filter="url(#shadow)">
+    <circle cx="388" cy="369" r="190" fill="url(#earth)"/>
+    <path d="M254 282c22-42 66-71 117-75 17 39 1 83-37 103-23 13-46 20-80 13-8-14-8-27 0-41Z" fill="url(#land)" opacity=".95"/>
+    <path d="M432 260c38-3 77 16 94 55 9 21 6 45-9 68-22 1-47-8-66-30-25-28-33-59-19-93Z" fill="url(#land)" opacity=".95"/>
+    <path d="M306 421c42-26 94-19 122 10 19 20 27 46 20 79-28 27-62 41-102 43-26-15-48-39-58-70 0-25 5-46 18-62Z" fill="url(#land)" opacity=".95"/>
+    <path d="M179 309c-10 47 6 104 41 143" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="16" stroke-linecap="round"/>
+    <path d="M215 178c-29 28-47 61-57 98" fill="none" stroke="#fff" stroke-opacity=".14" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <path class="dash" d="M107 488c72-29 119-85 171-83 43 2 64 34 108 27 52-8 65-80 130-79 54 1 92 34 134 16" fill="none" stroke="#196b5d" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="108" cy="488" r="12" fill="#f47f61" stroke="#fff7de" stroke-width="5"/>
+  <circle cx="650" cy="369" r="12" fill="#f47f61" stroke="#fff7de" stroke-width="5"/>
+
+  <g filter="url(#shadow)">
+    <path d="M220 354h192v122H220z" fill="#fff8e9"/>
+    <path d="m205 354 111-78 112 78Z" fill="#ee785d"/>
+    <path d="M235 476v-88h37v88M360 476v-88h37v88M301 476v-60h31v60" fill="#2a6f65"/>
+    <rect x="270" y="330" width="91" height="22" rx="11" fill="#173d36"/>
+    <text x="315.5" y="345" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#fff7de">ECO CAMPUS</text>
+    <rect x="295" y="300" width="43" height="52" rx="5" fill="#f5c766"/>
+    <path d="M316.5 301v-31" stroke="#173d36" stroke-width="5" stroke-linecap="round"/>
+    <path d="m316 276 26 11-26 11Z" fill="#b8e36b"/>
+    <path d="M184 481h263" stroke="#173d36" stroke-width="8" stroke-linecap="round"/>
+    <circle cx="257" cy="402" r="15" fill="#8ed6c7"/>
+    <path d="M257 387v30M242 402h30" stroke="#fff8e9" stroke-width="4"/>
+  </g>
+
+  <g class="float-b" filter="url(#shadow)">
+    <path d="M542 409h145v104H542z" fill="#fff8e9"/>
+    <path d="M528 409h174v-18H528Z" fill="#173d36"/>
+    <path d="M557 447h30v30h-30zM602 447h30v30h-30zM647 447h22v30h-22z" fill="#f5c766"/>
+    <path d="M556 513v21M676 513v21" stroke="#173d36" stroke-width="8" stroke-linecap="round"/>
+    <path d="M570 390c0-30 20-48 45-48s45 18 45 48" fill="none" stroke="#f47f61" stroke-width="10" stroke-linecap="round"/>
+  </g>
+
+  <g class="spin">
+    <path d="M632 188 587 146M632 188l53-20M632 188l-9 61" stroke="#fff8e9" stroke-width="11" stroke-linecap="round"/>
+    <circle cx="632" cy="188" r="13" fill="#173d36"/>
+    <path d="M632 229v78" stroke="#173d36" stroke-width="9" stroke-linecap="round"/>
+  </g>
+
+  <g>
+    <path d="M91 398c7-55 4-95-7-120 27 26 34 68 22 120Z" fill="#48a36e"/>
+    <path d="M95 400c24-47 45-72 64-84-10 34-29 63-55 84Z" fill="#77c867"/>
+    <path d="M82 400c-23-40-39-64-58-79 7 35 23 63 47 79Z" fill="#8dd76f"/>
+    <path d="M95 445v-57" stroke="#173d36" stroke-width="9" stroke-linecap="round"/>
+  </g>
+  <g>
+    <path d="M677 474c6-42 3-72-6-92 22 20 28 53 18 92Z" fill="#48a36e"/>
+    <path d="M680 475c18-35 35-54 48-63-8 26-22 48-42 63Z" fill="#77c867"/>
+    <path d="M671 475c-19-30-32-48-47-59 6 26 19 47 39 59Z" fill="#8dd76f"/>
+    <path d="M678 514v-40" stroke="#173d36" stroke-width="8" stroke-linecap="round"/>
+  </g>
+
+  <g transform="translate(162 483)" filter="url(#shadow)">
+    <circle cx="0" cy="39" r="24" fill="none" stroke="#173d36" stroke-width="7"/>
+    <circle cx="62" cy="39" r="24" fill="none" stroke="#173d36" stroke-width="7"/>
+    <path d="m0 39 24-32h24l14 32M0 39h62M24 7l14 32M39 7h20" fill="none" stroke="#f47f61" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="43" cy="-4" r="12" fill="#173d36"/>
+    <path d="m43 2-15 36h32Z" fill="#f5c766"/>
+  </g>
+
+  <g transform="translate(480 250)">
+    <rect x="-80" y="-29" width="160" height="58" rx="29" fill="#173d36"/>
+    <circle cx="-48" cy="0" r="18" fill="#b8e36b"/>
+    <path d="M-55 1c9-11 19-13 29-7-1 13-9 20-22 19" fill="none" stroke="#173d36" stroke-width="4" stroke-linecap="round"/>
+    <text x="15" y="-2" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#fff7de">2 MIN</text>
+    <text x="15" y="15" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#b8e36b">QUICK CHECK</text>
+  </g>
+</svg>
